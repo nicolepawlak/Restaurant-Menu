@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+        * {
+          margin: 0;
+          padding: 0;
+        }
+        
+        li {
+          display: inline;
+        }
+
+        hr {
+          width: 95%;
+          margin: auto;
+        }
+      </style>
+      <title>Wine Down</title>
+  </head>
+  <body>
+    <header>
+      <img
+        id = "header-img"
+        width = "500"
+        src = "https://i.pinimg.com/1200x/63/c8/56/63c8565403630f9d599c4fa66459f20a.jpg"
+      />
+      <h1>Wine Down</h1>
+      <nav>
+        <ul>
+          <li><a href = "menu-section">Menu</a></li>
+          <li><a href = "order-form-section">Order Form</a></li>
+          <li><a href = "about-section">About</a></li>
+          <li><a href = "contact-us-section">Contact Us</a></li>
+          <li><a href = "legal-section">Legal</a></li>
+        </ul>
+      </nav>
+    </header>
+    <br/>
+
+    <main>
+      <section id = "menu-section">
+        <h2>Menu</h2>
+        <article>
+          <img
+            width = "400"
+            src = "https://i.pinimg.com/1200x/49/d8/3e/49d83e4ac62ce3d446309c5bf9ca6d44.jpg"
+            />
+          <br><br>
+          <h3>Red Wines</h3>
+          <p>Lubanzi Red Blend | <i>An old-school rhone blend with a contemporary style</i><br>6oz | 9oz | bottle<br><i>$8 | $10 | $15</i></p>
+          <br>
+          <p>Never Look Back Cabernet Sauvignon | <i>A full-bodied, richly textured Cabernet Sauvignon with intense black fruit, well-integrated French oak and a smooth, lingering finish</i><br>6oz | 9oz | bottle<br><i>$8 | $10 | $15</i></p>
+        </article>
+        <br/><br/>
+      </section>
+
+        <section id = "place-your-order-section">
+          <h2>Place Your Order</h2>
+          <form>
+            <p><b>Red Wines</b></p>
+              <label for = "red-blend">Lubanzi Red Blend: <input type = "number" min = "0" max = "10"></label>
+              <br>
+              <label for = "cabernet">Never Look Back Cabernet: <input type = "number" min = "0" max = "10"></label>
+            <label for = "size"><p><i>Size</i></p><required></label>
+              <input type = "radio" name = "option"><label>6oz</label>
+              <br>
+              <input type = "radio" name = "option"><label>9oz</label>
+              <br>
+              <input type = "radio" name = "option"><label>bottle</label>
+              <br><br>
+            <p>Special Requests?</p>
+              <textarea = "requests" rows = "7" cols = "43" maxlength = "150" placeholder = "Comments"></textarea>
+            <br><br>
+            <input type = "submit" value = "Go to Checkout">
+          </form>
+      </section>
+    </main>
+    <footer>
+      <p>Made with love by <i>@nicolepawlak</i></p>
+    </footer>
+  </body>
+</html>
